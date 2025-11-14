@@ -1,0 +1,6 @@
+pydantic-ai
+selenium
+undetected-chromedriver
+bs4
+webdriver-manager
+fake-useragent

@@ -1,0 +1,8 @@
+.venv
+.work
+.vscode
+__pycache__
+selenium_profile
+*.pyc
+results.json
+config.yaml

@@ -1,0 +1,7 @@
+google_api_key: <key> # NOTE: API key needs to have access to generative language api and cloud vision api
+
+amazon_domain: amazon.de
+
+work_dir: .work
+profile_dir: .work/selenium_profile
+debug: False
